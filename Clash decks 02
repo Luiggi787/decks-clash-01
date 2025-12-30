@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Melhores Decks Clash Royale 2025</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 8px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+#deck {
+  margin-top: 20px;
+  background: #020617;
+  padding: 15px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏆 Melhores Decks 2025</h1>
+<p>Clique na arena 👇</p>
+
+<div class="buttons" id="arenaButtons"></div>
+
+<div id="deck">
+  <p>Selecione uma arena para ver o deck</p>
+</div>
+
+<script>
+const decks = {
+  1: "Gigante, Mosqueteira, Arqueiras, Flechas, Mini P.E.K.K.A, Cavaleiro, Goblins, Bombardeiro",
+  2: "Gigante, Bruxa, Mosqueteira, Flechas, Mini P.E.K.K.A, Valquíria, Goblins, Zap",
+  3: "Gigante, Príncipe, Mosqueteira, Flechas, Mini P.E.K.K.A, Valquíria, Arqueiras, Zap",
+  4: "Corredor, Mosqueteira, Canhão, Bola de Fogo, Esqueletos, Espírito de Gelo, Zap, Arqueiras",
+  5: "Gigante, Bruxa, Mosqueteira, Valquíria, Flechas, Zap, Arqueiras, Mini P.E.K.K.A",
+  6: "Gigante, Príncipe, Príncipe das Trevas, Mosqueteira, Bola de Fogo, Zap, Arqueiras, Mega Servo",
+  7: "Gigante, Príncipe, Príncipe das Trevas, Mosqueteira, Bola de Fogo, Zap, Morcegos, Gangue",
+  8: "Corredor 2.6 (Corredor, Mosqueteira, Canhão, Bola de Fogo, Zap, Esqueletos, Espírito de Gelo)",
+  9: "Gigante Goblin, Príncipe, Príncipe das Trevas, Bola de Fogo, Zap, Morcegos, Gangue, Mega Servo",
+  10: "Recrutas Reais, Porcos Reais, Zappies, Máquina Voadora, Bola de Fogo, Barril, Flechas",
+};
+
+// arenas 11 a 28 (placeholder – você pode atualizar depois)
+for (let i = 11; i <= 28; i++) {
+  decks[i] = "Deck meta 2025 – Controle / Beatdown (ajustável)";
+}
+
+const buttonsDiv = document.getElementById("arenaButtons");
+const deckDiv = document.getElementById("deck");
+
+for (let i = 1; i <= 28; i++) {
+  const btn = document.createElement("button");
+  btn.innerText = "Arena " + i;
+  btn.onclick = () => {
+    deckDiv.innerHTML = `<h2>Arena ${i}</h2><p>${decks[i]}</p>`;
+  };
+  buttonsDiv.appendChild(btn);
+}
+</script>
+
+</body>
+</html>
